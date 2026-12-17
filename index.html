@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Pac Man</title><link rel="stylesheet" href="style.css">
+        <script src="game.js" defer></script></head><body><main class="app">
+            <header>
+                <div>
+                    
+                    <h1>Themba's <span>PacMan</span></h1>
+                    <p>Collect the dots. Avoid the enemies. Clear the maze to move to next Level.</p>
+                </div>
+                <section class="stats">
+                    <div>Score<strong id="score">0</strong></div>
+                    <div>Lives<strong id="lives">3</strong></div>
+                    <div>Level<strong id="level">1</strong></div>
+                    <div>Best<strong id="best">0</strong></div></section></header>
+                    <section class="cabinet"><div class="label"><span id="status" role="status">Ready to play</span></div>
+                        <div class="board"><canvas id="game" width="720" height="620" aria-label="Maze game"></canvas>
+                            <div id="overlay" class="overlay">
+                                <h2 id="overlayTitle">READY TO PLAY?</h2>
+                                <button id="play">START GAME</button>
+                            </div>
+                        
+                        </div><div class="toolbar">
+                                    <button id="pause">Pause</button>
+                                    <button id="restart">Restart</button>
+                                </div>
+                            </section>
+                                    <section class="bottom">
+                                        <div>
+                                            <h2>How to play</h2>
+                                            <p>The yellow ball is yours. Collect the small dots, avoid the coloured enemy balls and The big dots are for power mode.</p>
+                                            <h10><strong>Press Space button to pause Game.</strong></h10>
+                                        </div>
+                                        <div class="pad"><button class="up" data-dir="up">UP</button>
+                                            <button class="left" data-dir="left">LEFT</button>
+                                            <button class="down" data-dir="down">DOWN</button>
+                                            <button class="right" data-dir="right">RIGHT</button>
+                                        </div>
+                                    </section>
+                                </main>
+                            </body>
+</html>
